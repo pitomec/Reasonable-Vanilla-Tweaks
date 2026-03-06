@@ -2,11 +2,8 @@
 Reasonable Vanilla Tweaks
 </h1>
 <p align="center">
-    <a href=""><img alt="Minecraft Version" src="https://img.shields.io/badge/Minecraft-1.21.11-%2300b36b?style=for-the-badge&labelColor=black">
-    </a>
-    <a href="https://modrinth.com/datapack/reasonable-vanilla-tweaks">
-    <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/reasonable-vanilla-tweaks?style=for-the-badge&logo=modrinth&label=modrinth&labelColor=black&color=%2300b36b">
-    </a>
+    <a href=""><img alt="Minecraft Version" src="https://img.shields.io/badge/Minecraft-1.21.11-%2300b36b?style=for-the-badge&labelColor=black"></a>
+    <a href="https://modrinth.com/datapack/reasonable-vanilla-tweaks"><img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/reasonable-vanilla-tweaks?style=for-the-badge&logo=modrinth&label=modrinth&labelColor=black&color=%2300b36b"></a>
 </p>
 
 ## Features
