@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "new_recipes:name_tag"
+        ]
+    },
+    "criteria": {
+        "has_paper": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:paper"
+                    }
+                ]
+            }
+        },
+        "has_nugget": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "#new_recipes:metal_nuggets"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "new_recipes:name_tag"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_paper",
+            "has_nugget",
+            "has_recipe"
+        ]
+    ]
+}

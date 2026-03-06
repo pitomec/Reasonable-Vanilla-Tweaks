@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "new_recipes:golden_nautilus_armor"
+        ]
+    },
+    "criteria": {
+        "has_gold": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:gold_ingot"
+                    }
+                ]
+            }
+        },
+        "has_shell": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:nautilus_shell"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "new_recipes:golden_nautilus_armor"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_gold",
+            "has_shell",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        " .",
+        "P "
+    ],
+    "key": {
+        "P": "minecraft:paper",
+        ".": "#new_recipes:metal_nuggets"
+    },
+    "result": {
+        "id": "minecraft:name_tag",
+        "count": 1
+    }
+}
