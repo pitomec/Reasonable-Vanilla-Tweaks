@@ -1,0 +1,32 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "unpackable:melon_to_melon_slice"
+        ]
+    },
+    "criteria": {
+        "has_melon": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:melon"
+                    }
+                ]
+            }
+        },
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "unpackable:melon_to_melon_slice"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_melon",
+            "has_recipe"
+        ]
+    ]
+}
